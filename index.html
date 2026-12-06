@@ -171,6 +171,57 @@ footer .lead2{color:#C6D1DD;max-width:620px;font-size:17px}
  .menu a:not(.cta-sm){display:none}
 }
 @media(max-width:560px){.gallery{grid-template-columns:1fr}.results{grid-template-columns:1fr 1fr}.job{padding:24px 20px}}
+
+/* ===== colour and card styling ===== */
+:root{--teal:#0E7C86;--teal-soft:#E3F3F4;--alt:#EDF2F8}
+section.alt{background:var(--alt)}
+.hero{background:linear-gradient(135deg,#0E1A2B 0%,#13294B 55%,#1F4A7A 100%);border-bottom:none}
+.hero .label{color:#8EC0EE}
+.hero h1{color:#FFFFFF}
+.hero .role{color:#9FD3D8}
+.hero .lead{color:#D6DFEA}
+.hero .btn.primary{background:#FFFFFF;color:var(--navy);border-color:#FFFFFF}
+.hero .btn.primary:hover{background:#E3ECF6;border-color:#E3ECF6}
+.hero .btn.outline{color:#FFFFFF;border-color:#8FA9C7}
+.hero .btn.outline:hover{background:rgba(255,255,255,.12);color:#fff}
+.glance{box-shadow:0 26px 50px -24px rgba(0,0,0,.55);border:none}
+.metrics{background:#F2F6FB}
+.metric strong{color:var(--blue)}
+.num{background:var(--teal-soft);color:var(--teal)}
+.point{border-left:4px solid var(--teal)}
+.job{border-left:4px solid var(--navy);box-shadow:0 10px 26px -20px rgba(14,26,43,.35)}
+.date{background:var(--teal-soft);color:var(--teal)}
+.org{color:var(--teal)}
+.card{border-top:4px solid var(--blue);box-shadow:0 10px 26px -22px rgba(14,26,43,.35)}
+.plan .card{border-top:4px dashed var(--teal)}
+.step{background:#FFFFFF;border-top:4px solid var(--teal)}
+.case{border-top:5px solid var(--navy);box-shadow:0 16px 36px -26px rgba(14,26,43,.4)}
+.cat{background:var(--teal-soft);color:var(--teal)}
+.res{background:linear-gradient(180deg,#F3F7FC 0%,#E8F0F9 100%);border-color:#D3DFEC}
+.insight{background:var(--teal-soft);border-left:4px solid var(--teal)}
+.tag{background:#EEF4FA;border-color:#D5E2EF}
+.filters button.on,.filters button:hover{background:var(--teal);border-color:var(--teal)}
+.label{color:var(--teal)}
+/* tool bars */
+.tools{padding:6px 22px 18px;border-top:1px solid var(--line)}
+.tools small{display:block;font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:600;margin:14px 0 6px}
+.trow{display:flex;align-items:center;gap:12px;padding:8px 0}
+.ti{flex:none;width:34px;height:34px;border-radius:8px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center}
+.ti svg{width:17px;height:17px}
+.tb{flex:1}
+.tb b{display:block;font-size:14.5px;font-weight:600;color:var(--ink)}
+.bar{height:6px;border-radius:6px;background:#E3EAF2;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--teal),var(--blue))}
+/* technical skills */
+.tech{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:24px}
+.tech .card h3{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.sk2{margin-bottom:16px}
+.sk2:last-child{margin-bottom:0}
+.sk2 .top{display:flex;justify-content:space-between;gap:10px;font-size:15.5px;color:var(--ink);font-weight:500}
+.sk2 .top em{font-style:normal;font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
+.sk2 .bar{height:7px}
+.legend{font-size:14px;color:var(--muted);margin:-8px 0 24px}
+@media(max-width:960px){.tech{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -200,6 +251,7 @@ footer .lead2{color:#C6D1DD;max-width:620px;font-size:17px}
     <div class="row"><small>Background</small><b>Banking operations, KYC and customer data</b></div>
     <div class="row"><small>Tools</small><b>SQL, Python, Power BI, Snowflake, Microsoft Purview</b></div>
     <div class="row"><small>Studying</small><b>MBAI, Ontario Tech University</b></div>
+    <div class="tools"><small>Core Tools</small><div class="trow"><div class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 20V10M12 20V4M18 20v-7"/></svg></div><div class="tb"><b>Power BI</b><div class="bar"><i style="width:72%"></i></div></div></div><div class="trow"><div class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><div class="tb"><b>SQL</b><div class="bar"><i style="width:72%"></i></div></div></div><div class="trow"><div class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div><div class="tb"><b>Python</b><div class="bar"><i style="width:66%"></i></div></div></div><div class="trow"><div class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><div class="tb"><b>Excel</b><div class="bar"><i style="width:80%"></i></div></div></div><div class="trow"><div class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div class="tb"><b>Microsoft Purview</b><div class="bar"><i style="width:58%"></i></div></div></div></div>
   </div>
 </div></header>
 
@@ -308,7 +360,7 @@ footer .lead2{color:#C6D1DD;max-width:620px;font-size:17px}
     <div class="card"><div class="kind">Course Certificate &nbsp;·&nbsp; Sep 2025</div><h3>Foundations: Data, Data, Everywhere</h3><div class="org">Google, through Coursera</div><p>The data analysis lifecycle, analytical thinking and the core tools data analysts use, including spreadsheets and SQL.</p><a class="btn outline" style="margin-top:16px;padding:8px 16px;font-size:14px" href="https://coursera.org/verify/FBK86XRIPFRD" target="_blank" rel="noopener">Verify certificate</a></div>
   </div>
   <div class="subhead">Working Towards</div>
-  <p class="subintro">Professional certifications planned during my master's programme.</p>
+  <p class="subintro">Industry-recognized certifications in AI governance and data management that build on my master's studies.</p>
   <div class="plan">
     <div class="card"><div class="kind">Planned Certification</div><h3>Artificial Intelligence Governance Professional (AIGP)</h3><div class="org">IAPP</div><p>The recognized certification for responsible AI governance, risk and compliance.</p></div>
     <div class="card"><div class="kind">Planned Certification</div><h3>Certified Data Management Professional (CDMP)</h3><div class="org">DAMA International</div><p>The leading certification for data management and data governance practice.</p></div>
@@ -474,10 +526,16 @@ footer .lead2{color:#C6D1DD;max-width:620px;font-size:17px}
   <div class="label">Skills</div>
   <h2>Skills &amp; Expertise</h2>
   <p class="intro">The tools I use and the areas I work in.</p>
+  <div class="tech">
+    <div class="card"><h3>Analytics &amp; Programming</h3><div class="sk2"><div class="top"><span>SQL (joins, aggregation, data quality checks)</span><em>Intermediate</em></div><div class="bar"><i style="width:72%"></i></div></div><div class="sk2"><div class="top"><span>Python (Pandas, NumPy, Matplotlib)</span><em>Intermediate</em></div><div class="bar"><i style="width:66%"></i></div></div><div class="sk2"><div class="top"><span>Power BI (dashboards, KPI reporting)</span><em>Intermediate</em></div><div class="bar"><i style="width:72%"></i></div></div><div class="sk2"><div class="top"><span>Excel</span><em>Proficient</em></div><div class="bar"><i style="width:80%"></i></div></div></div>
+    <div class="card"><h3>Data Quality &amp; Governance</h3><div class="sk2"><div class="top"><span>Data validation and cleaning</span><em>Advanced</em></div><div class="bar"><i style="width:85%"></i></div></div><div class="sk2"><div class="top"><span>Metadata, business glossary and lineage</span><em>Intermediate</em></div><div class="bar"><i style="width:66%"></i></div></div><div class="sk2"><div class="top"><span>Microsoft Purview</span><em>Working knowledge</em></div><div class="bar"><i style="width:58%"></i></div></div><div class="sk2"><div class="top"><span>Snowflake</span><em>Working knowledge</em></div><div class="bar"><i style="width:55%"></i></div></div></div>
+    <div class="card"><h3>Business &amp; Domain</h3><div class="sk2"><div class="top"><span>KYC and customer due diligence</span><em>Advanced</em></div><div class="bar"><i style="width:90%"></i></div></div><div class="sk2"><div class="top"><span>Customer data and record management</span><em>Advanced</em></div><div class="bar"><i style="width:88%"></i></div></div><div class="sk2"><div class="top"><span>Requirements, user stories and BRDs</span><em>Intermediate</em></div><div class="bar"><i style="width:70%"></i></div></div><div class="sk2"><div class="top"><span>Process mapping and gap analysis</span><em>Intermediate</em></div><div class="bar"><i style="width:68%"></i></div></div></div>
+  </div>
+  <p class="legend">Levels reflect hands-on use in my work, training and projects.</p>
   <div class="skills">
     <div class="card"><h3>Data Quality</h3><div class="tags"><span class="tag">Data Validation</span><span class="tag">Data Cleaning</span><span class="tag">Data Quality Rules</span><span class="tag">Completeness Checks</span><span class="tag">Record Matching</span></div></div>
     <div class="card"><h3>Data &amp; AI Governance</h3><div class="tags"><span class="tag">Metadata Management</span><span class="tag">Business Glossary</span><span class="tag">Data Lineage</span><span class="tag">Data Classification</span><span class="tag">Data Ownership</span><span class="tag">MDM Principles</span></div></div>
-    <div class="card"><h3>Analytics &amp; BI</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Snowflake</span></div></div>
+    <div class="card"><h3>Analytics &amp; BI</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Snowflake</span></div></div>
     <div class="card"><h3>Business Analysis</h3><div class="tags"><span class="tag">Requirements Gathering</span><span class="tag">User Stories</span><span class="tag">Acceptance Criteria</span><span class="tag">Process Mapping</span><span class="tag">Gap Analysis</span><span class="tag">BRD</span></div></div>
     <div class="card"><h3>Banking &amp; Compliance</h3><div class="tags"><span class="tag">KYC</span><span class="tag">Customer Due Diligence</span><span class="tag">Customer Onboarding</span><span class="tag">Reconciliation</span><span class="tag">Data Protection</span></div></div>
     <div class="card"><h3>Ways of Working</h3><div class="tags"><span class="tag">Attention to Detail</span><span class="tag">Clear Documentation</span><span class="tag">Confidentiality</span><span class="tag">Stakeholder Communication</span></div></div>
